@@ -9,11 +9,11 @@ Please note that reading through everything here is not necessary. This only exi
 * Robot communication and video feeds
 * To be expanded upon
 ## Prerequisites
-Hardware - An Intel RealSense camera, a Raspberry Pi, and a computer are all the hardware you'll need for testing, other than your robot itself
+**Hardware** - An Intel RealSense camera, a Raspberry Pi, and a computer are all the hardware you'll need for testing, other than your robot itself
 
-Python - Though the RealSense API, as well as OpenCV have support in other languages (Namely C++), Team 166 opted to use python for our purposes. Should you opt to use another language, you will find ample support online.
+**Python** - Though the RealSense API, as well as OpenCV have support in other languages (Namely C++), Team 166 opted to use python for our purposes. Should you opt to use another language, you will find ample support online.
 
-Linux - Prior knowledge of GNU/Linux operating systems and the command line, while not explicitly necessary, will aid greatly in troubleshooting issues once testing moves to the Raspberry Pi. Looking up online tutorials may help with this, or you can set up a virtual machine to experiment safely with a GNU/Linux system.
+**Linux** - Prior knowledge of GNU/Linux operating systems and the command line, while not explicitly necessary, will aid greatly in troubleshooting issues once testing moves to the Raspberry Pi. Looking up online tutorials may help with this, or you can set up a virtual machine to experiment safely with a GNU/Linux system.
 ## Setting up the environment
 Assuming you have a Python environment properly configured, you should be able to install all necessary python libraries with the following command
 ### Windows
