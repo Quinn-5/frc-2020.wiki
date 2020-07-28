@@ -1,4 +1,3 @@
-# FRC Vision With the RealSense Camera
 This page exists to document the process used to set up, program, test, and implement the Intel RealSense Depth Camera for use in the FRC 2020 game, Infinite Recharge.
 
 Please note that reading through everything here is not necessary. This only exists to document the process I went through. It may or may not be relevant to your use case.
